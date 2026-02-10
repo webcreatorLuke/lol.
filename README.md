@@ -1,1 +1,1 @@
-# lol.
+67 MEANS  YOUR A GOD
